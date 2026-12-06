@@ -51,3 +51,12 @@ OS本体
 rootパスワード	管理者アカウントの認証	rootログイン時など
 一般ユーザーのパスワード	kasuzuki の認証	ログイン時・sudo実行時
 暗号化パスフレーズ	ディスクの暗号化を解除	OS起動時
+
+
+
+
+
+パッケージの違い
+DebianとRockyでなぜ変わるか
+DebianとRockyLinuxの違い
+RHELとは
